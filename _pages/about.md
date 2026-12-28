@@ -7,21 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-<figure>
-  <img src="{{ base_path }}/images/research/eic-evolving-view-of-the-proton.jpg" alt="Illustration of the proton at three levels of detail, from three quarks to many quarks and gluons">
-  <figcaption>Three views of the proton, from three quarks to a dense mix of quarks and gluons. The Electron-Ion Collider is being built to map this structure. Illustration: <a href="https://www.flickr.com/photos/brookhavenlab/51978766177/">Brookhaven National Laboratory</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/2.0/">CC BY-NC-ND 2.0</a>.</figcaption>
-</figure>
-
 I am a Ph.D. candidate in Computer Science at Old Dominion University, advised by
 [Yaohang Li](https://www.cs.odu.edu/~yaohang/), and expect to graduate in 2028. My research is in **machine learning for scientific inference**: diffusion and other generative models for
 ill-posed inverse problems, where many solutions fit the data and the prior knowledge is incomplete. My main
 testbed is hadronic physics. Recent work recovers physical distributions directly from raw scattering
 events, and expands the prior's parameter domain during inference when the starting domain is too narrow.
 
-<figure class="half">
-  <img src="{{ base_path }}/images/research/jlab-hall-c.jpg" alt="Experimental equipment in Hall C at Jefferson Lab">
+<figure>
   <img src="{{ base_path }}/images/research/research-areas-illustration.jpg" alt="Illustration: three circles in which random noise turns step by step into a nucleon with three colored quarks, joined by search branches, with a colored constraint graph above and below">
-  <figcaption>Experimental <a href="https://www.flickr.com/photos/jeffersonlab/52470714631/">Hall C</a> at Jefferson Lab (photo: Aileen Devlin, DOE's Jefferson Lab), next to an illustration of my research: noise denoised step by step into a nucleon, with pruned search branches between the steps and a solved constraint graph around them.</figcaption>
+  <figcaption>An illustration of my research: noise denoised step by step into a nucleon, with pruned search branches between the steps and a solved constraint graph around them.</figcaption>
 </figure>
 
 Before the Ph.D., I worked on **combinatorial optimization**: learning-based methods for constraint
