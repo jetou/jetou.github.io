@@ -20,7 +20,7 @@ is incomplete.
 <figure class="half">
   <img src="{{ base_path }}/images/research/jlab-hall-c.jpg" alt="Experimental equipment in Hall C at Jefferson Lab">
   <img src="{{ base_path }}/images/research/research-areas-illustration.jpg" alt="Illustration: three circles in which random noise turns step by step into a nucleon with three colored quarks, joined by search branches, with a colored constraint graph above and below">
-  <figcaption>Left: experimental <a href="https://www.flickr.com/photos/jeffersonlab/52470714631/">Hall C</a> at Jefferson Lab (photo: Aileen Devlin, DOE's Jefferson Lab). Right: an illustration of my research, with noise denoised step by step into a nucleon, pruned search branches between the steps, and a solved constraint graph around them.</figcaption>
+  <figcaption>Experimental <a href="https://www.flickr.com/photos/jeffersonlab/52470714631/">Hall C</a> at Jefferson Lab (photo: Aileen Devlin, DOE's Jefferson Lab), next to an illustration of my research: noise denoised step by step into a nucleon, with pruned search branches between the steps and a solved constraint graph around them.</figcaption>
 </figure>
 
 Before starting the Ph.D., my research was in **combinatorial optimization**: learning-based methods for
