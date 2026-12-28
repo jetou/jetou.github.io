@@ -1,10 +1,12 @@
 ---
 title: "Neural Network Representation of Generalized Parton Distributions (NNGPD)"
 collection: publications
-category: manuscripts
+category: physics
+authors: '<b>Jitao Xu</b>, H. Jang, Z. Panjsheeri, G. W. Chern, Y. Li, S. Liuti, D. Adams, et al.'
+venue_short: 'arXiv preprint, 2026'
 permalink: /publication/2026-nngpd
-excerpt: 'A neural network parameterisation of generalized parton distributions. arXiv preprint.'
-date: 2026-01-01
+excerpt: 'Represents generalized parton distributions with neural networks in place of hand-chosen functional forms.'
+date: 2026-05-01
 venue: 'arXiv preprint arXiv:2605.06994'
 paperurl: 'https://arxiv.org/abs/2605.06994'
 citation: 'Jitao Xu, H. Jang, Z. Panjsheeri, G. W. Chern, Y. Li, S. Liuti, D. Adams, et al. (2026). &quot;Neural Network Representation of Generalized Parton Distributions (NNGPD).&quot; <i>arXiv preprint arXiv:2605.06994</i>.'

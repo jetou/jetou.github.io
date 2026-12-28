@@ -1,10 +1,14 @@
 ---
 title: "Active Diffusion-Based Inference for Ill-Posed Inverse Problems Under Incomplete Priors"
 collection: publications
-category: conferences
+category: physics
+authors: '<b>Jitao Xu</b>, N. Sato, Y. Li'
+venue_short: 'IJCAI-ECAI 2026, Main Track'
+paperurl: 'https://www.ijcai.org/proceedings/2026/570'
+arxivurl: 'https://arxiv.org/abs/2608.27080'
 permalink: /publication/2026-active-diffusion-inference
-excerpt: 'Diffusion-based active inference for inverse problems where the prior information available is incomplete. Accepted to the main track of IJCAI-ECAI 2026.'
-date: 2026-01-01
+excerpt: 'A diffusion-model solver that expands its parameter domain during inference, so it stays reliable when the prior is incomplete.'
+date: 2026-08-01
 venue: 'Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026), Main Track'
 citation: 'Jitao Xu, N. Sato, Y. Li. (2026). &quot;Active Diffusion-Based Inference for Ill-Posed Inverse Problems Under Incomplete Priors.&quot; <i>Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026)</i>, Main Track.'
 ---

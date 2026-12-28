@@ -1,7 +1,9 @@
 ---
 title: "Finding and Exploring Promising Search Space for the 0-1 Multidimensional Knapsack Problem"
 collection: publications
-category: manuscripts
+category: optimization
+authors: '<b>Jitao Xu</b>, H. Li, M. Yin'
+venue_short: 'Applied Soft Computing, 2024'
 permalink: /publication/2024-multidimensional-knapsack
 excerpt: 'A hybrid large-neighbourhood-search and evolutionary method that established new lower bounds on ten hard benchmark instances.'
 date: 2024-01-01

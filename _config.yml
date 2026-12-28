@@ -83,10 +83,10 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  conferences:
-    title: 'Conference Papers'
-  manuscripts:
-    title: 'Journal Articles and Preprints'
+  physics:
+    title: 'AI for Physics'
+  optimization:
+    title: 'Combinatorial Optimization'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

@@ -1,7 +1,9 @@
 ---
 title: "Towards an Event-Level Analysis in Hadronic Physics Using Generative AI-Based Surrogates"
 collection: publications
-category: conferences
+category: physics
+authors: 'T. Alghamdi, <b>Jitao Xu</b>, N. Ramachandra, N. Sato, Y. Li'
+venue_short: 'IEEE ICTAI 2025'
 permalink: /publication/2025-event-level-hadronic-surrogates
 excerpt: 'Generative surrogate models that make event-level analysis tractable in hadronic physics.'
 date: 2025-01-01

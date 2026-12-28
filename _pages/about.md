@@ -28,8 +28,10 @@ constraint satisfaction and for large-scale knapsack problems.
 
 ## Service
 
-I am on the AAAI 2027 program committee and review for KDD 2027 (AI4Sciences Track), AISTATS 2027 and
-CVPR 2027.
+- Program Committee member, AAAI 2027
+- Reviewer, KDD 2027 (AI4Sciences Track)
+- Reviewer, AISTATS 2027
+- Reviewer, CVPR 2027
 
 ## Teaching
 

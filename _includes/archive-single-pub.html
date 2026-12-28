@@ -1,0 +1,22 @@
+{% include base_path %}
+{% comment %}
+  Compact publication entry for the Research page: title, authors, venue with links, one-line summary.
+  Uses the front-matter fields authors, venue_short, paperurl, arxivurl, codeurl and excerpt.
+{% endcomment %}
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h3 class="archive__item-title" itemprop="headline">
+      <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a>
+    </h3>
+    <p class="archive__item-excerpt">
+      {{ post.authors }}<br />
+      <i>{{ post.venue_short | default: post.venue }}</i>
+      {% if post.paperurl %} &middot; <a href="{{ post.paperurl }}">{% if post.paperurl contains 'arxiv.org' %}arXiv{% else %}paper{% endif %}</a>{% endif %}
+      {% if post.arxivurl %} &middot; <a href="{{ post.arxivurl }}">arXiv</a>{% endif %}
+      {% if post.codeurl %} &middot; <a href="{{ post.codeurl }}">code</a>{% endif %}
+    </p>
+    {% if post.excerpt %}
+      <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+  </article>
+</div>

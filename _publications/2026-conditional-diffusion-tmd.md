@@ -1,7 +1,9 @@
 ---
 title: "Learning Transverse Momentum Distributions from Raw Scattering Events via Conditional Diffusion"
 collection: publications
-category: conferences
+category: physics
+authors: '<b>Jitao Xu</b>, C. Cocuzza, K. Braga, D. Lersch, N. Sato, Y. Li'
+venue_short: 'Conference on Physics and AI (PAI), 2026'
 permalink: /publication/2026-conditional-diffusion-tmd
 excerpt: 'A conditional diffusion model that learns transverse momentum distributions directly from raw scattering events, without an intermediate binning or unfolding step.'
 date: 2026-01-01

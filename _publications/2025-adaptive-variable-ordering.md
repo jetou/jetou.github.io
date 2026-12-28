@@ -1,9 +1,12 @@
 ---
 title: "Prediction-Based Adaptive Variable Ordering Heuristics for Constraint Satisfaction Problems"
 collection: publications
-category: conferences
+category: optimization
+authors: '<b>Jitao Xu</b>, Y. Wu, H. Li, M. Yin'
+venue_short: 'AAAI 2025'
+paperurl: 'https://ojs.aaai.org/index.php/AAAI/article/view/33239'
 permalink: /publication/2025-adaptive-variable-ordering
-excerpt: 'A learning-based framework that predicts which variable ordering heuristic to apply at each decision point in a CSP solver. AAAI 2025.'
+excerpt: 'Reads the shape of the early search tree to choose a variable ordering heuristic for each constraint satisfaction problem.'
 date: 2025-01-01
 venue: 'Proceedings of the AAAI Conference on Artificial Intelligence, 39(11)'
 citation: 'Jitao Xu, Y. Wu, H. Li, M. Yin. (2025). &quot;Prediction-Based Adaptive Variable Ordering Heuristics for Constraint Satisfaction Problems.&quot; <i>Proceedings of the AAAI Conference on Artificial Intelligence</i>, 39(11), 11390.'
