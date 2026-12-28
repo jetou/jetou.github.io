@@ -10,13 +10,52 @@ author_profile: true
 <p>I have taught undergraduate computer science at Old Dominion University as a teaching assistant and a
 guest lecturer.</p>
 
-<h2>Courses taught</h2>
+<h2>Teaching Interests</h2>
+
+<p>Core undergraduate courses:</p>
+<ul>
+  <li>Introduction to Programming (Python)</li>
+  <li>Programming Fundamentals I &amp; II (C++, Java)</li>
+  <li>Data Structures and Algorithms</li>
+  <li>Discrete Structures</li>
+  <li>Computer Organization and Architecture</li>
+  <li>Operating Systems</li>
+  <li>Web Development</li>
+</ul>
+
+<p>Electives and graduate courses:</p>
+<ul>
+  <li>Artificial Intelligence</li>
+  <li>Machine Learning and Deep Learning</li>
+  <li>Natural Language Processing</li>
+  <li>Computer and Network Security</li>
+</ul>
+
+<h2>Teaching Approach</h2>
+
+<p><strong>I produce the problem before introducing the machinery.</strong> In CS 471, Operating Systems,
+the concept students found hardest was concurrency, because a race condition is invisible: the code looks
+correct and usually runs correctly, until one time it does not. Abstract explanations of critical sections
+did not land. What worked was having students run a deliberately broken counter a thousand times and watch
+the output drift. Once they had seen the bug, mutexes and semaphores described something real.</p>
+
+<p><strong>I write code in front of students, mistakes included.</strong> In CS 312, Internet Concepts, I
+built hands-on exercises in place of finished examples. Students learn more from watching an instructor hit
+an error, read the message, form a hypothesis and test it than from seeing polished code appear. Debugging
+is the actual skill of the profession, and it is best taught by demonstration.</p>
+
+<p><strong>I look for the students who do not ask.</strong> A student who is struggling often will not say
+so, so I use low-stakes checkpoints early in the term to see where each student stands, and I reach out
+first. I give written feedback on code aimed at the next assignment, because a comment on why an approach
+is fragile teaches more than a score.</p>
+
+<h2>Courses Taught</h2>
 
 {% for post in site.teaching reversed %}
   {% include archive-single.html %}
 {% endfor %}
 
-<h2>Instructional training and service</h2>
+<h2>Instructional Training and Service</h2>
 
 <ul>
   <li>Graduate Teaching Assistant Instructors' Institute, Old Dominion University, Fall 2025</li>

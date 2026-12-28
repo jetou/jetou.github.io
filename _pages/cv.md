@@ -14,9 +14,10 @@ redirect_from:
 Education
 ======
 * **Ph.D. in Computer Science**, Old Dominion University, Sept 2024 – present
+  * Advisor: [Yaohang Li](https://www.cs.odu.edu/~yaohang/)
   * Advanced to candidacy; written and oral comprehensive examinations passed
   * GPA 4.00/4.00
-  * Research focus: AI for physics, machine learning methods for scientific inference
+  * Research focus: machine learning for scientific inference (diffusion and generative models, inverse problems)
 * **M.S. in Computer Technology**, Northeast Normal University, 2021 – 2024
   * Thesis: *Machine Learning Applications in Combinatorial Optimization*
 * **B.S. in Computer Science**, Fujian University of Technology, 2016 – 2020
@@ -24,7 +25,7 @@ Education
 Research experience
 ======
 * **Graduate Research Assistant**, Old Dominion University, Sept 2024 – present
-  * Doctoral research in AI for physics
+  * Doctoral research in machine learning for scientific inference
 * **Algorithm Engineer, Intern**, SmartAHC, Shanghai, Mar – July 2020
   * YOLOv3-based CNN models for real-time detection, deployed to Android with Keras
 
