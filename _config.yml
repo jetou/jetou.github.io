@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Jitao Xu"
 title_separator          : "-"
 name                     : &name "Jitao Xu"
-description              : &description "Ph.D. candidate in Computer Science at Old Dominion University. Research in AI for physics; undergraduate CS teaching."
+description              : &description "Ph.D. candidate in Computer Science at Old Dominion University, working on AI for physics."
 url                      : https://jetou.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jetou/jetou.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.png"
   name             : "Jitao Xu"
   pronouns         : # example: "she/her"
-  bio              : "Ph.D. candidate in Computer Science. AI for physics, and teaching undergraduates."
+  bio              : "Ph.D. candidate in Computer Science, working on AI for physics."
   location         : "Norfolk, Virginia"
   employer         : "Old Dominion University"
   uri              : # URL
