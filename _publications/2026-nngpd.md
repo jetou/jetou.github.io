@@ -3,13 +3,13 @@ title: "Neural Network Representation of Generalized Parton Distributions (NNGPD
 collection: publications
 category: physics
 authors: '<b>Jitao Xu</b>, H. Jang, Z. Panjsheeri, G. W. Chern, Y. Li, S. Liuti, D. Adams, et al.'
-venue_short: 'arXiv preprint, 2026'
+venue_short: 'European Physical Journal C, 2026 (accepted)'
 permalink: /publication/2026-nngpd
 excerpt: 'Represents generalized parton distributions with neural networks in place of hand-chosen functional forms.'
 date: 2026-05-01
-venue: 'arXiv preprint arXiv:2605.06994'
+venue: 'European Physical Journal C (accepted); arXiv:2605.06994'
 paperurl: 'https://arxiv.org/abs/2605.06994'
-citation: 'Jitao Xu, H. Jang, Z. Panjsheeri, G. W. Chern, Y. Li, S. Liuti, D. Adams, et al. (2026). &quot;Neural Network Representation of Generalized Parton Distributions (NNGPD).&quot; <i>arXiv preprint arXiv:2605.06994</i>.'
+citation: 'Jitao Xu, H. Jang, Z. Panjsheeri, G. W. Chern, Y. Li, S. Liuti, D. Adams, et al. (2026). &quot;Neural Network Representation of Generalized Parton Distributions (NNGPD).&quot; <i>European Physical Journal C</i>, accepted. arXiv:2605.06994.'
 ---
 
 Generalized parton distributions encode the three-dimensional structure of the nucleon, but their

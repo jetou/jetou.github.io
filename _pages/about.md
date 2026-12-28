@@ -23,12 +23,12 @@ satisfaction and for large-scale knapsack problems.
 
 ## News
 
+- **Dec 2026:** [NNGPD]({{ base_path }}/publication/2026-nngpd), a neural network representation of generalized
+  parton distributions, accepted to the *European Physical Journal C*.
 - **Aug 2026:** [Paper]({{ base_path }}/publication/2026-active-diffusion-inference) at IJCAI-ECAI 2026 (main
   track) on active diffusion-based inference for ill-posed inverse problems.
 - **Jun 2026:** [Poster]({{ base_path }}/publication/2026-conditional-diffusion-tmd) at the Conference on Physics
   and AI (PAI26), Stanford, on learning transverse momentum distributions from raw scattering events.
-- **May 2026:** [NNGPD]({{ base_path }}/publication/2026-nngpd), a neural network representation of generalized
-  parton distributions, posted on arXiv.
 - **Nov 2025:** [Paper]({{ base_path }}/publication/2025-event-level-hadronic-surrogates) at IEEE ICTAI 2025 on
   generative surrogates for event-level analysis in hadronic physics.
 - **Feb 2025:** [Paper]({{ base_path }}/publication/2025-adaptive-variable-ordering) at AAAI 2025 on adaptive
